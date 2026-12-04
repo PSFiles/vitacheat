@@ -6,6 +6,7 @@
 # Note: This is a preliminary attempt at finding codes for this title. Unless otherwise stated, these codes only alter the stats and values of the characters available at the start of the game.
 # Note 2: This code interferes with the way CP points are accrued.
 
+
 _V0 9999 HP All Characters
 $0200 83D61E10 0000270F
 $0200 83D61E14 0000270F
@@ -39,3 +40,40 @@ $0200 83D65FEC 0000270F
 $0200 83D65FF0 0000270F
 $0200 83D65FF4 0000270F
 $0200 83D65FF8 0000270F
+
+_V0 Inf Mira (Money)
+$0200 83D65FC8 05F5E0FF
+
+_V0 Inf Sephit
+$4201 83D65FE0 0000270F
+$0007 00000004 00000000
+
+_V0 MAX HP(All Players)
+$4201 83D61DE0 0001869F
+$0006 00000034 00000000
+$4201 83D61DDC 0001869F
+$0006 00000034 00000000
+
+_V0 Inf EP&CP(All Players)
+$4201 83D61DE6 0000270F
+$0006 00000034 00000000
+$4201 83D61DE8 0000270F
+$0006 00000034 00000000
+$4201 83D61DEA 000000C8
+$0006 00000034 00000000
+
+_V0 Max Level(After Fight)
+$4101 83D61DEC 00008D5F
+$0006 00000034 00000000
+
+# STRを上げて一撃で倒す為、一部の敵無効
+
+_V0 One Hit Kill(All Players)
+$4101 83D61DF0 1E611E61
+$0006 00000034 00000000
+
+# DEF(物理防御力)のみ
+
+_V0 Mega Defense(All Players)
+$4101 83D61DF2 0000270F
+$0006 00000034 00000000
