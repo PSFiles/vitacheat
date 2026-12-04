@@ -55,9 +55,27 @@ removed; verified block-by-block (7990 upstream blocks, 0 lost).
   comments so the files parse cleanly.
 - `LIST.md` regenerated from the `# Title:` header of every file (685 entries).
 
+## Second pass: local collection
+
+A local collection of 830 files (822 titles plus 8 alternate variants under
+`Check/`) was merged in on top of the consolidated tree.
+
+- 144 titles existed only locally and were copied in as-is.
+- 170 titles existed on both sides with different content; 1480 fork-side
+  cheats were appended.
+- 588 cheat blocks shared a name but carried different code. Both versions are
+  kept: the consolidated block keeps its name, the local one is appended with
+  an `[alt]` suffix so it can be told apart and tested in-game.
+- The 8 `Check/` variants contributed 118 cheats the same way. They are
+  unverified alternates and are marked `[alt]` for that reason.
+
+Verified in both directions: no block from the previous commit was lost, and
+every block from the local collection is represented.
+
 ## Totals
 
 | | Files | Cheat blocks |
 |---|---|---|
 | Upstream | 676 | 7990 |
-| Consolidated | 685 | 8166 |
+| After fork merge | 685 | 8166 |
+| After local merge | 829 | 12093 |
